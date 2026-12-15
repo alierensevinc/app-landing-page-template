@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg">
-    <!-- Icon set for feature cards. Use: <svg><use href="assets/icons.svg#ID"></use></svg>
+    <!-- Icon catalog for feature cards. Copy the shapes inside a symbol into the page: <svg viewBox="0 0 24 24">SHAPES</svg>
          Outline style, 24x24, drawn with stroke (styled in styles.css .icon svg). Based on Lucide (ISC). -->
     <symbol id="activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
     <symbol id="bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></symbol>

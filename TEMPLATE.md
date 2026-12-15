@@ -46,7 +46,7 @@ Every `[UPPER_CASE]` token must be replaced. Same token = same value in every fi
 | `[HERO_DESCRIPTION]` | index | 1–2 sentences |
 | `[HERO_BADGE]` (repeat 2–3) | index | Short facts: `Free`, `Works offline`, `No sign-up` |
 | `[FEATURES_TITLE]`, `[FEATURES_SUBTITLE]` | index | Section heading + one line |
-| `[FEATURE_ICON]` (repeat) | index | One icon id from `assets/icons.svg` (see step 6) |
+| `[FEATURE_ICON]` (repeat) | index | The shapes inside one `<symbol>` of `assets/icons.svg`, copied inline (see step 6) |
 | `[FEATURE_TITLE]` (repeat) | index | 2–4 words |
 | `[FEATURE_DESCRIPTION]` (repeat) | index | Max 2 short sentences |
 | `[STAT_VALUE]`, `[STAT_LABEL]` (repeat 4) | index | Real numbers only, e.g. `3,000+` / `questions`. Drop the block if there are no real numbers |
@@ -117,9 +117,9 @@ Fill the dark mode block with the app's dark palette. If the app has no dark mod
 Set `[THEME_COLOR]` in the HTML files to the same value as `--bg`.
 
 ### Icons
-Feature icons come from `assets/icons.svg`. Use the symbol id as `[FEATURE_ICON]`:
+Feature icons come from the catalog `assets/icons.svg`. Pick a symbol and copy the shapes inside it (the `<path>`, `<circle>`, `<rect>` elements, not the `<symbol>` tag) as `[FEATURE_ICON]`. Icons are inlined because browsers block external SVG references when a page is opened as a local file. Available symbols:
 `activity`, `bell`, `book`, `calendar`, `camera`, `chart`, `check`, `clock`, `globe`, `heart`, `lightbulb`, `lock`, `map-pin`, `moon`, `music`, `pencil`, `search`, `shield`, `smile`, `sparkles`, `star`, `target`, `trophy`, `users`, `wifi-off`, `zap`.
-If none fits, add a new `<symbol>` to `assets/icons.svg` in the same outline style (24x24 viewBox, paths only, no fill or stroke attributes).
+If none fits, draw a new one in the same outline style (24x24 viewBox, shapes only, no fill or stroke attributes). After filling, delete `assets/icons.svg`; the site does not load it.
 
 ### Fonts
 Montserrat ships locally in `assets/fonts/` in three weights: 400 (text), 600 (labels, buttons), 700 (headings). Do not add other weights or Google Fonts links.
@@ -161,7 +161,7 @@ Then delete `TEMPLATE.md`.
 ## 8. Final check
 
 The finished site must contain exactly these files at the root:
-`index.html`, `privacy-policy.html`, `terms-and-conditions.html`, `styles.css`, `app-ads.txt`, `README.md`, `LICENSE`, `assets/` (with `icon.png`, `screen-N.png`, `icons.svg`, `fonts/`).
+`index.html`, `privacy-policy.html`, `terms-and-conditions.html`, `styles.css`, `app-ads.txt`, `README.md`, `LICENSE`, `assets/` (with `icon.png`, `screen-N.png`, `fonts/`).
 
 Run these; all must print nothing:
 
