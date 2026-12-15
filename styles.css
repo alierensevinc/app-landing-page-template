@@ -130,6 +130,9 @@ img { display: block; max-width: 100%; }
 .store-badge { display: inline-block; }
 .store-badge img { height: 54px; width: auto; transition: transform .15s ease; }
 .store-badge:hover img { transform: translateY(-2px); }
+/* The Google Play badge image has built-in padding; this lines it up with the App Store badge */
+.store-badge.play img { height: 80px; margin: -13px -8px; }
+.cta .store-badge { margin: 4px 6px; }
 .store-meta { display: flex; flex-wrap: wrap; gap: 6px 16px; color: var(--muted); font-size: 0.9rem; }
 .store-meta span { display: inline-flex; align-items: center; gap: 8px; }
 .store-meta span::before { content: ""; width: 10px; height: 5px; border: solid var(--secondary); border-width: 0 0 2px 2px; transform: translateY(-2px) rotate(-45deg); }

@@ -10,6 +10,7 @@ The finished site must look like the other app sites: same files, same head tags
 Ask the user for anything below you cannot find. Read the App Store page if a link is given.
 
 - App Store link (gives `[APP_STORE_ID]`, `[APP_STORE_URL]`, name, description)
+- Google Play link, if the app also has an Android version (gives `[PLAY_STORE_URL]`)
 - GitHub repo name of the site (gives `[SITE_URL]`)
 - Site language: `en` or `tr` (default `en`)
 - Which optional legal blocks apply (see step 4); check the app's code or ask
@@ -41,6 +42,7 @@ Every `[UPPER_CASE]` token must be replaced. Same token = same value in every fi
 | `[THEME_COLOR]` | all HTML | Same hex as `--bg` in `styles.css` |
 | `[APP_STORE_ID]` | index | Digits only, e.g. `6752579615` |
 | `[APP_STORE_URL]` | all | `https://apps.apple.com/app/id<APP_STORE_ID>` |
+| `[PLAY_STORE_URL]` | all | Only with the `ANDROID` block: `https://play.google.com/store/apps/details?id=<package>` |
 | `[HERO_EYEBROW]` | index | 2–5 words, e.g. `New daily puzzle every morning` |
 | `[HERO_TITLE]` + `[HERO_TITLE_HIGHLIGHT]` | index | Headline split in two; the highlight part is colored. Max ~8 words total. A value proposition, not the app name |
 | `[HERO_DESCRIPTION]` | index | 1–2 sentences |
@@ -80,6 +82,7 @@ Decide from the app's code (`package.json`, `app.json`, `Info.plist`) or ask. Ne
 | `CAMERA_PHOTOS` | uses camera or photo library. Fill `[CAMERA_PURPOSE]` | privacy |
 | `HEALTH` | uses HealthKit. Fill `[HEALTH_DATA_TYPES]` | privacy, support |
 | `NOTIFICATIONS` | sends notifications. Fill `[NOTIFICATION_PURPOSE]` | privacy, support |
+| `ANDROID` | also ships on Google Play (a native Android app or an Android build). Badges, footer link, Android steps in support, Advertising ID and Google Play terms. For `tr` sites use `tr_badge_web_generic.png` and alt `Google Play'den edinin`. Set `[PLATFORMS]` to the iOS devices only; the block adds Android | all |
 | `DISCLAIMER` | shows finance, health, exam or news data that users might rely on. Fill `[DISCLAIMER_TEXT]` | terms |
 
 In privacy `THIRD_PARTY`: add one list item per SDK kept above (Google AdMob → `https://policies.google.com/privacy`, Firebase → `https://firebase.google.com/support/privacy`, RevenueCat → `https://www.revenuecat.com/privacy`). Delete the markers if none.
@@ -137,6 +140,7 @@ Replace this repo's `README.md` with:
 > **<one-line value proposition>**
 
 [![Download on the App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)]([APP_STORE_URL])
+[![Get it on Google Play](https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png)]([PLAY_STORE_URL])   (only with the `ANDROID` block)
 
 ## Key Features
 

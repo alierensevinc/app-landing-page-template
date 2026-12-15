@@ -53,7 +53,7 @@
 
                 <!-- OPTIONAL:ADS -->
                 <h3>Advertising</h3>
-                <p>The Service shows ads provided by Google AdMob. To serve and measure ads, AdMob may collect Your Device's advertising identifier (IDFA), IP address, approximate location and ad interaction data. On iOS, personalized ads are only shown if You allow tracking through Apple's App Tracking Transparency prompt; You can change this at any time in Settings &gt; Privacy &amp; Security &gt; Tracking. Learn more in <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google's advertising policy</a>.</p>
+                <p>The Service shows ads provided by Google AdMob. To serve and measure ads, AdMob may collect Your Device's advertising identifier (IDFA on iOS<!-- OPTIONAL:ANDROID -->, Advertising ID on Android<!-- /OPTIONAL:ANDROID -->), IP address, approximate location and ad interaction data. On iOS, personalized ads are only shown if You allow tracking through Apple's App Tracking Transparency prompt; You can change this at any time in Settings &gt; Privacy &amp; Security &gt; Tracking.<!-- OPTIONAL:ANDROID --> On Android, You can choose personalized or non-personalized ads in the consent form the Application shows, and reset or delete Your advertising ID in Your Device settings.<!-- /OPTIONAL:ANDROID --> Learn more in <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google's advertising policy</a>.</p>
                 <!-- /OPTIONAL:ADS -->
 
                 <!-- OPTIONAL:ANALYTICS -->
@@ -104,6 +104,7 @@
                 <p>The Service relies on the following third parties, each with its own privacy policy:</p>
                 <ul>
                     <li><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple App Store</a></li>
+                    <!-- OPTIONAL:ANDROID --><li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play</a></li><!-- /OPTIONAL:ANDROID -->
                     <!-- REPEAT:THIRD_PARTY (one per extra SDK/service the app uses; delete if none) -->
                     <li><a href="[THIRD_PARTY_PRIVACY_URL]" target="_blank" rel="noopener">[THIRD_PARTY_NAME]</a></li>
                     <!-- /REPEAT:THIRD_PARTY -->
@@ -135,6 +136,7 @@
             <a href="index.html" class="brand"><img src="assets/icon.png" alt="">[APP_NAME]</a>
             <nav aria-label="Footer">
                 <a href="[APP_STORE_URL]">App Store</a>
+                <!-- OPTIONAL:ANDROID --><a href="[PLAY_STORE_URL]">Google Play</a><!-- /OPTIONAL:ANDROID -->
                 <a href="privacy-policy.html">Privacy Policy</a>
                 <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
                 <a href="support.html">Support</a>

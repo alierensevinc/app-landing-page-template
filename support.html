@@ -29,7 +29,7 @@
         <div class="wrap">
             <article>
                 <h1>Support</h1>
-                <p>Need help with [APP_NAME]? Most questions are answered below. If yours is not, email us at <a href="mailto:[CONTACT_EMAIL]">[CONTACT_EMAIL]</a>. Please include your device model and iOS version. We usually reply within a few days.</p>
+                <p>Need help with [APP_NAME]? Most questions are answered below. If yours is not, email us at <a href="mailto:[CONTACT_EMAIL]">[CONTACT_EMAIL]</a>. Please include your device model and system version (iOS<!-- OPTIONAL:ANDROID --> or Android<!-- /OPTIONAL:ANDROID -->). We usually reply within a few days.</p>
 
                 <h2>Frequently Asked Questions</h2>
 
@@ -39,19 +39,19 @@
 
                 <!-- /REPEAT:FAQ -->
                 <h3>Which devices are supported?</h3>
-                <p>[APP_NAME] is available for [PLATFORMS] on the App Store.</p>
+                <p>[APP_NAME] is available for [PLATFORMS] on the App Store<!-- OPTIONAL:ANDROID --> and for Android phones on Google Play<!-- /OPTIONAL:ANDROID -->.</p>
 
                 <h3>Where is my data stored?</h3>
                 <p>Your data is stored on your device. Deleting [APP_NAME] also deletes it, so keep that in mind before removing the app.</p>
 
                 <!-- OPTIONAL:NOTIFICATIONS -->
                 <h3>I don't get notifications</h3>
-                <p>Open the Settings app, go to Notifications, choose [APP_NAME] and turn on Allow Notifications. Also check that a Focus mode is not silencing them.</p>
+                <p>Open the Settings app, go to Notifications, choose [APP_NAME] and turn on Allow Notifications. Also check that a Focus mode is not silencing them.<!-- OPTIONAL:ANDROID --> On Android, open Settings, go to Apps, choose [APP_NAME], then Notifications, and turn them on.<!-- /OPTIONAL:ANDROID --></p>
 
                 <!-- /OPTIONAL:NOTIFICATIONS -->
                 <!-- OPTIONAL:LOCATION -->
                 <h3>Location does not work</h3>
-                <p>Open the Settings app, go to Privacy &amp; Security, then Location Services, choose [APP_NAME] and allow access While Using the App.</p>
+                <p>Open the Settings app, go to Privacy &amp; Security, then Location Services, choose [APP_NAME] and allow access While Using the App.<!-- OPTIONAL:ANDROID --> On Android, open Settings, go to Apps, choose [APP_NAME], then Permissions, Location, and choose Allow only while using the app.<!-- /OPTIONAL:ANDROID --></p>
 
                 <!-- /OPTIONAL:LOCATION -->
                 <!-- OPTIONAL:HEALTH -->
@@ -75,6 +75,7 @@
             <a href="index.html" class="brand"><img src="assets/icon.png" alt="">[APP_NAME]</a>
             <nav aria-label="Footer">
                 <a href="[APP_STORE_URL]">App Store</a>
+                <!-- OPTIONAL:ANDROID --><a href="[PLAY_STORE_URL]">Google Play</a><!-- /OPTIONAL:ANDROID -->
                 <a href="privacy-policy.html">Privacy Policy</a>
                 <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
                 <a href="support.html">Support</a>
