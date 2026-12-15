@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="[LANG]">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support · [APP_NAME]</title>
+    <meta name="description" content="Help and answers to common questions about [APP_NAME].">
+    <meta name="theme-color" content="[THEME_COLOR]">
+    <link rel="icon" type="image/png" href="assets/icon.png">
+    <link rel="apple-touch-icon" href="assets/icon.png">
+    <link rel="preload" href="assets/fonts/Montserrat-Bold.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="nav">
+        <div class="wrap">
+            <a href="index.html" class="brand"><img src="assets/icon.png" alt="">[APP_NAME]</a>
+            <nav class="nav-links" aria-label="Main">
+                <a href="index.html">Home</a>
+                <a class="btn" href="[APP_STORE_URL]">Download</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="legal">
+        <div class="wrap">
+            <article>
+                <h1>Support</h1>
+                <p>Need help with [APP_NAME]? Most questions are answered below. If yours is not, email us at <a href="mailto:[CONTACT_EMAIL]">[CONTACT_EMAIL]</a>. Please include your device model and iOS version. We usually reply within a few days.</p>
+
+                <h2>Frequently Asked Questions</h2>
+
+                <!-- REPEAT:FAQ (1-4 app-specific questions; delete if none) -->
+                <h3>[FAQ_QUESTION]</h3>
+                <p>[FAQ_ANSWER]</p>
+
+                <!-- /REPEAT:FAQ -->
+                <h3>Which devices are supported?</h3>
+                <p>[APP_NAME] is available for [PLATFORMS] on the App Store.</p>
+
+                <h3>Where is my data stored?</h3>
+                <p>Your data is stored on your device. Deleting [APP_NAME] also deletes it, so keep that in mind before removing the app.</p>
+
+                <!-- OPTIONAL:NOTIFICATIONS -->
+                <h3>I don't get notifications</h3>
+                <p>Open the Settings app, go to Notifications, choose [APP_NAME] and turn on Allow Notifications. Also check that a Focus mode is not silencing them.</p>
+
+                <!-- /OPTIONAL:NOTIFICATIONS -->
+                <!-- OPTIONAL:LOCATION -->
+                <h3>Location does not work</h3>
+                <p>Open the Settings app, go to Privacy &amp; Security, then Location Services, choose [APP_NAME] and allow access While Using the App.</p>
+
+                <!-- /OPTIONAL:LOCATION -->
+                <!-- OPTIONAL:HEALTH -->
+                <h3>My Apple Health data does not show up</h3>
+                <p>Open the Health app, tap your profile picture, go to Apps under Privacy, choose [APP_NAME] and turn on the data types you want to share.</p>
+
+                <!-- /OPTIONAL:HEALTH -->
+                <!-- OPTIONAL:ADS -->
+                <h3>Why does the app show ads?</h3>
+                <p>Ads keep [APP_NAME] free. Ads are personalized only if you allow tracking; you can change this any time in Settings, Privacy &amp; Security, Tracking.</p>
+
+                <!-- /OPTIONAL:ADS -->
+                <h3>How do I report a bug or suggest a feature?</h3>
+                <p>Email us at <a href="mailto:[CONTACT_EMAIL]">[CONTACT_EMAIL]</a>. A short description and a screenshot help us a lot.</p>
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap">
+            <a href="index.html" class="brand"><img src="assets/icon.png" alt="">[APP_NAME]</a>
+            <nav aria-label="Footer">
+                <a href="[APP_STORE_URL]">App Store</a>
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+                <a href="support.html">Support</a>
+                <a href="mailto:[CONTACT_EMAIL]">Contact</a>
+            </nav>
+            <span>&copy; [YEAR] [DEVELOPER_NAME]</span>
+        </div>
+    </footer>
+
+</body>
+
+</html>

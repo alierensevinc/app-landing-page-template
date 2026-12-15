@@ -56,7 +56,8 @@ Every `[UPPER_CASE]` token must be replaced. Same token = same value in every fi
 | `[SCREENSHOT_TITLE]`, `[SCREENSHOT_CAPTION]` (repeat) | index | 1–3 words + short caption |
 | `[CTA_TITLE]`, `[CTA_DESCRIPTION]` | index | Closing call to action |
 | `[LOCAL_DATA_DESCRIPTION]` | privacy | One sentence: what the app saves on the device (progress, settings, favorites...) |
-| Placeholders inside optional blocks | privacy / terms | Only if that block is kept |
+| `[FAQ_QUESTION]`, `[FAQ_ANSWER]` (repeat 1–4) | support | Questions only this app gets, answered from what the app really does (how a mode works, works offline, why a permission is needed). The general questions below them are already written |
+| Placeholders inside optional blocks | privacy / terms / support | Only if that block is kept |
 | `[ADMOB_PUBLISHER_ID]` | app-ads.txt | See defaults |
 
 ## 3. Markers
@@ -71,19 +72,19 @@ Decide from the app's code (`package.json`, `app.json`, `Info.plist`) or ask. Ne
 
 | Block | Keep if the app... | Files |
 |---|---|---|
-| `ADS` | shows AdMob ads (`react-native-google-mobile-ads`) | privacy, terms |
+| `ADS` | shows AdMob ads (`react-native-google-mobile-ads`) | privacy, terms, support |
 | `ANALYTICS` | uses Firebase Analytics, Crashlytics, etc. Fill `[ANALYTICS_PROVIDER]` | privacy |
 | `PURCHASES` | has in-app purchases or subscriptions (RevenueCat, StoreKit) | privacy, terms |
 | `ACCOUNT` | has sign-in. Fill `[SIGN_IN_PROVIDERS]` | privacy, terms |
-| `LOCATION` | asks for location. Fill `[LOCATION_PURPOSE]` | privacy |
+| `LOCATION` | asks for location. Fill `[LOCATION_PURPOSE]` | privacy, support |
 | `CAMERA_PHOTOS` | uses camera or photo library. Fill `[CAMERA_PURPOSE]` | privacy |
-| `HEALTH` | uses HealthKit. Fill `[HEALTH_DATA_TYPES]` | privacy |
-| `NOTIFICATIONS` | sends notifications. Fill `[NOTIFICATION_PURPOSE]` | privacy |
+| `HEALTH` | uses HealthKit. Fill `[HEALTH_DATA_TYPES]` | privacy, support |
+| `NOTIFICATIONS` | sends notifications. Fill `[NOTIFICATION_PURPOSE]` | privacy, support |
 | `DISCLAIMER` | shows finance, health, exam or news data that users might rely on. Fill `[DISCLAIMER_TEXT]` | terms |
 
 In privacy `THIRD_PARTY`: add one list item per SDK kept above (Google AdMob → `https://policies.google.com/privacy`, Firebase → `https://firebase.google.com/support/privacy`, RevenueCat → `https://www.revenuecat.com/privacy`). Delete the markers if none.
 
-If the site language is `tr`: translate all page text, including fixed labels (`Features`, `Download`, `Privacy Policy`, `Contact`...) and both legal pages. Keep file names in English.
+If the site language is `tr`: translate all page text, including fixed labels (`Features`, `Download`, `Privacy Policy`, `Contact`...) both legal pages and the support page. Keep file names in English.
 
 ## 5. Assets
 
@@ -153,6 +154,7 @@ Replace this repo's `README.md` with:
 - [Landing Page](index.html)
 - [Privacy Policy](privacy-policy.html)
 - [Terms & Conditions](terms-and-conditions.html)
+- [Support](support.html)
 - **Contact**: [[CONTACT_EMAIL]](mailto:[CONTACT_EMAIL])
 ```
 
@@ -161,7 +163,7 @@ Then delete `TEMPLATE.md`.
 ## 8. Final check
 
 The finished site must contain exactly these files at the root:
-`index.html`, `privacy-policy.html`, `terms-and-conditions.html`, `styles.css`, `app-ads.txt`, `README.md`, `LICENSE`, `assets/` (with `icon.png`, `screen-N.png`, `fonts/`).
+`index.html`, `privacy-policy.html`, `terms-and-conditions.html`, `support.html`, `styles.css`, `app-ads.txt`, `README.md`, `LICENSE`, `assets/` (with `icon.png`, `screen-N.png`, `fonts/`).
 
 Run these; all must print nothing:
 

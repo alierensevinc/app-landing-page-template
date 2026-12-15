@@ -10,6 +10,7 @@ Plain HTML + one CSS file, light and dark mode, no build step, no emoji.
 | `index.html` | Landing page: nav, hero, features, optional stats, screenshots, call to action, footer |
 | `privacy-policy.html` | Standard privacy policy with optional blocks (ads, analytics, purchases, location, ...) |
 | `terms-and-conditions.html` | Standard terms with optional blocks |
+| `support.html` | Support page: contact, app-specific questions and common answers, with the same optional blocks |
 | `styles.css` | All styles. Colors live in the `THEME` block at the top |
 | `app-ads.txt` | AdMob seller file |
 | `assets/` | `icon.png` and `screen-N.png` placeholders, `icons.svg` feature icon set, `fonts/` Montserrat 400/600/700 |
