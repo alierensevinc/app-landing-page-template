@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<!--
+  App landing page template. See TEMPLATE.md before editing.
+  - Replace every [PLACEHOLDER].
+  - REPEAT:X blocks: duplicate the item inside as many times as needed, then delete the markers.
+  - OPTIONAL:X blocks: keep (and delete the markers) or delete the whole block.
+  - Delete this comment when done.
+-->
+<html lang="[LANG]">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[PAGE_TITLE]</title>
+    <meta name="description" content="[META_DESCRIPTION]">
+    <meta name="theme-color" content="[THEME_COLOR]">
+    <link rel="icon" type="image/png" href="assets/icon.png">
+    <link rel="apple-touch-icon" href="assets/icon.png">
+    <link rel="canonical" href="[SITE_URL]">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="[PAGE_TITLE]">
+    <meta property="og:description" content="[META_DESCRIPTION]">
+    <meta property="og:image" content="[SITE_URL]assets/icon.png">
+    <meta property="og:url" content="[SITE_URL]">
+    <meta name="twitter:card" content="summary">
+    <meta name="apple-itunes-app" content="app-id=[APP_STORE_ID]">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="nav">
+        <div class="wrap">
+            <a href="#" class="brand"><img src="assets/icon.png" alt="">[APP_NAME]</a>
+            <nav class="nav-links" aria-label="Main">
+                <a href="#features">Features</a>
+                <a href="#screenshots">Screenshots</a>
+                <a class="btn" href="[APP_STORE_URL]">Download</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="wrap">
+                <div>
+                    <span class="eyebrow">[HERO_EYEBROW]</span>
+                    <h1>[HERO_TITLE] <span>[HERO_TITLE_HIGHLIGHT]</span></h1>
+                    <p class="lead">[HERO_DESCRIPTION]</p>
+                    <div class="store-row">
+                        <a class="store-badge" href="[APP_STORE_URL]">
+                            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                                alt="Download on the App Store" width="162" height="54">
+                        </a>
+                        <div class="store-meta">
+                            <!-- REPEAT:HERO_BADGE (2-3) -->
+                            <span>[HERO_BADGE]</span>
+                            <!-- /REPEAT:HERO_BADGE -->
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-phones" aria-hidden="true">
+                    <div class="phone back"><img src="assets/screen-2.png" alt=""></div>
+                    <div class="phone front"><img src="assets/screen-1.png" alt=""></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="section">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>[FEATURES_TITLE]</h2>
+                    <p>[FEATURES_SUBTITLE]</p>
+                </div>
+
+                <div class="features">
+                    <!-- REPEAT:FEATURE (3 or 6) -->
+                    <article class="feature">
+                        <div class="icon" aria-hidden="true">[FEATURE_ICON]</div>
+                        <h3>[FEATURE_TITLE]</h3>
+                        <p>[FEATURE_DESCRIPTION]</p>
+                    </article>
+                    <!-- /REPEAT:FEATURE -->
+                </div>
+
+                <!-- OPTIONAL:STATS -->
+                <div class="strip">
+                    <!-- REPEAT:STAT (exactly 4) -->
+                    <div><strong>[STAT_VALUE]</strong><span>[STAT_LABEL]</span></div>
+                    <!-- /REPEAT:STAT -->
+                </div>
+                <!-- /OPTIONAL:STATS -->
+            </div>
+        </section>
+
+        <section id="screenshots" class="section gallery-section">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>[SCREENSHOTS_TITLE]</h2>
+                    <p>[SCREENSHOTS_SUBTITLE]</p>
+                </div>
+            </div>
+            <div class="gallery">
+                <!-- REPEAT:SCREENSHOT (one per image in assets/, screen-1.png, screen-2.png, ...) -->
+                <figure>
+                    <div class="phone"><img src="assets/[SCREENSHOT_FILE]" alt="[SCREENSHOT_ALT]" loading="lazy"></div>
+                    <figcaption>[SCREENSHOT_TITLE]<small>[SCREENSHOT_CAPTION]</small></figcaption>
+                </figure>
+                <!-- /REPEAT:SCREENSHOT -->
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap">
+                <div class="cta">
+                    <img class="app-icon" src="assets/icon.png" alt="[APP_NAME] app icon">
+                    <h2>[CTA_TITLE]</h2>
+                    <p>[CTA_DESCRIPTION]</p>
+                    <a class="store-badge" href="[APP_STORE_URL]">
+                        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                            alt="Download on the App Store" width="162" height="54">
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap">
+            <a href="#" class="brand"><img src="assets/icon.png" alt="">[APP_NAME]</a>
+            <nav aria-label="Footer">
+                <a href="[APP_STORE_URL]">App Store</a>
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+                <a href="mailto:[CONTACT_EMAIL]">Contact</a>
+            </nav>
+            <span>&copy; [YEAR] [DEVELOPER_NAME]</span>
+        </div>
+    </footer>
+
+</body>
+
+</html>
