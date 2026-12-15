@@ -1,7 +1,7 @@
 # app-landing-page-template
 
 A clean, responsive landing page template for iOS apps, ready for GitHub Pages.
-Plain HTML + one CSS file, light and dark mode, no build step.
+Plain HTML + one CSS file, light and dark mode, no build step, no emoji.
 
 ## What's inside
 
@@ -12,7 +12,7 @@ Plain HTML + one CSS file, light and dark mode, no build step.
 | `terms-and-conditions.html` | Standard terms with optional blocks |
 | `styles.css` | All styles. Colors live in the `THEME` block at the top |
 | `app-ads.txt` | AdMob seller file |
-| `assets/` | `icon.png` and `screen-N.png` placeholders |
+| `assets/` | `icon.png` and `screen-N.png` placeholders, `icons.svg` feature icon set, `fonts/` Montserrat 400/600/700 |
 | `TEMPLATE.md` | Step-by-step fill-in instructions, written so an AI assistant can follow them |
 
 ## Create a site for a new app

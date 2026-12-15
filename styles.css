@@ -1,23 +1,34 @@
 /* =========================================================
-   THEME — the only block you need to edit per app.
-   Pick colors from the app icon / brand. Keep contrast readable.
+   THEME: the only block to edit per app.
+   Take every value from the app's own color palette
+   (theme / colors file in the app code), not from guesses.
    ========================================================= */
 :root {
-    --primary: #1e7bf2;        /* brand color: links, highlights, icon tiles */
-    --primary-dark: #1557c0;   /* darker brand shade: CTA gradient end */
-    --accent: #2fa84f;         /* secondary color: check marks, alt icon tiles */
+    /* Brand */
+    --primary: #1e7bf2;        /* main brand color: highlights, links, buttons, icon tiles */
+    --primary-dark: #1557c0;   /* darker shade of primary: CTA gradient end */
+    --on-primary: #ffffff;     /* text/icons placed on primary (CTA box) */
+    --secondary: #2fa84f;      /* second brand color: check marks, every 2nd icon tile */
+
+    /* Surfaces & text */
     --bg: #f7f9fc;             /* page background */
-    --surface: #ffffff;        /* cards, gallery band, legal card */
+    --surface: #ffffff;        /* cards, screenshots band, legal card */
     --text: #0f172a;           /* main text */
     --muted: #64748b;          /* secondary text */
     --line: #e2e8f0;           /* borders */
-    --radius: 28px;
-    --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+    /* Shape & type */
+    --radius: 28px;            /* card corner radius */
+    --font: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
+/* Dark mode. If the app has no dark mode, delete this whole @media block. */
 @media (prefers-color-scheme: dark) {
     :root {
         --primary: #4c9bff;
+        --primary-dark: #1e7bf2;
+        --on-primary: #ffffff;
+        --secondary: #4cc46d;
         --bg: #0b1120;
         --surface: #141c2f;
         --text: #f1f5f9;
@@ -26,6 +37,11 @@
     }
 }
 /* ======================= END THEME ======================= */
+
+/* Fonts: Montserrat 400 (text), 600 (labels, buttons), 700 (headings). Only these three files are shipped. */
+@font-face { font-family: 'Montserrat'; src: url('assets/fonts/Montserrat-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Montserrat'; src: url('assets/fonts/Montserrat-SemiBold.ttf') format('truetype'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Montserrat'; src: url('assets/fonts/Montserrat-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
 
 *, *::before, *::after { box-sizing: border-box; }
 
@@ -105,7 +121,7 @@ img { display: block; max-width: 100%; }
     font-size: clamp(2.6rem, 6vw, 4.6rem);
     line-height: 1.04;
     letter-spacing: -0.045em;
-    font-weight: 800;
+    font-weight: 700;
 }
 .hero h1 span { color: var(--primary); }
 .lead { font-size: clamp(1.05rem, 1.6vw, 1.25rem); color: var(--muted); max-width: 520px; margin: 0 0 32px; }
@@ -115,21 +131,22 @@ img { display: block; max-width: 100%; }
 .store-badge img { height: 54px; width: auto; transition: transform .15s ease; }
 .store-badge:hover img { transform: translateY(-2px); }
 .store-meta { display: flex; flex-wrap: wrap; gap: 6px 16px; color: var(--muted); font-size: 0.9rem; }
-.store-meta span::before { content: "✓"; color: var(--accent); font-weight: 700; margin-right: 6px; }
+.store-meta span { display: inline-flex; align-items: center; gap: 8px; }
+.store-meta span::before { content: ""; width: 10px; height: 5px; border: solid var(--secondary); border-width: 0 0 2px 2px; transform: translateY(-2px) rotate(-45deg); }
 
 /* ---------- Phone mockups ---------- */
 .phone {
     position: relative;
     aspect-ratio: 1320 / 2868;
-    padding: 2.4%;
-    border-radius: 15% / 7%;
+    padding: 1.1%;
+    border-radius: 14% / 6.5%;
     background: #0b0f19;
     box-shadow:
-        inset 0 0 0 2px #2a3142,
+        inset 0 0 0 1px #2a3142,
         0 40px 80px -30px rgba(15, 23, 42, .45),
         0 18px 36px -18px rgba(15, 23, 42, .35);
 }
-.phone img { width: 100%; height: 100%; object-fit: cover; border-radius: 13% / 6%; }
+.phone img { width: 100%; height: 100%; object-fit: cover; border-radius: 13.2% / 6.1%; }
 
 .hero-phones { position: relative; height: 600px; }
 .hero-phones .phone { position: absolute; width: 270px; }
@@ -140,7 +157,7 @@ img { display: block; max-width: 100%; }
 section { scroll-margin-top: 80px; }
 .section { padding: 96px 0; }
 .section-head { text-align: center; max-width: 640px; margin: 0 auto 56px; }
-.section-head h2 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; letter-spacing: -0.035em; margin: 0 0 14px; font-weight: 800; }
+.section-head h2 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; letter-spacing: -0.035em; margin: 0 0 14px; font-weight: 700; }
 .section-head p { color: var(--muted); font-size: 1.1rem; margin: 0; }
 
 /* ---------- Features ---------- */
@@ -161,10 +178,11 @@ section { scroll-margin-top: 80px; }
     border-radius: 14px;
     display: grid;
     place-items: center;
-    font-size: 24px;
+    color: var(--primary);
     background: color-mix(in srgb, var(--primary) 14%, transparent);
 }
-.feature:nth-child(even) .icon { background: color-mix(in srgb, var(--accent) 16%, transparent); }
+.icon svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.feature:nth-child(even) .icon { color: var(--secondary); background: color-mix(in srgb, var(--secondary) 16%, transparent); }
 
 /* ---------- Stats strip ---------- */
 .strip {
@@ -201,7 +219,7 @@ section { scroll-margin-top: 80px; }
     text-align: center;
     border-radius: 36px;
     padding: 72px 24px;
-    color: #fff;
+    color: var(--on-primary);
     background:
         radial-gradient(circle at 20% 0%, rgba(255, 255, 255, .18), transparent 45%),
         linear-gradient(135deg, var(--primary), var(--primary-dark));
